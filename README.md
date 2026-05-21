@@ -1,4 +1,4 @@
-# 🪨📄✂️ Jokenpô Ultimate — 21 Opções
+# 🪨📄✂️ Jokenpô — Jogo Clássico Interativo
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Linguagem Principal">
@@ -7,34 +7,35 @@
 
 ## 📌 Sobre o Projeto
 
-O **Jokenpô Ultimate** leva o clássico jogo de Pedra, Papel e Tesoura a um nível totalmente insano. Em vez das 3 opções tradicionais (ou das 5 do famoso *Spock/Lagarto*), esta implementação em Python conta com um ecossistema complexo de **21 opções colecionáveis e interativas**.
+Este projeto é uma versão interativa e muito bem estruturada do clássico jogo **Jokenpô** (Pedra, Papel e Tesoura) desenvolvido em Python. 
 
-Cada um dos elementos possui uma hierarquia matemática estrita de forças e fraquezas, gerando centenas de combinações e resultados possíveis a cada rodada. O projeto desafia a lógica algorítmica tradicional para mapear colisões de escolhas sem poluir o código com milhares de estruturas `if/else` repetitivas.
+A aplicação roda diretamente no terminal e foi construída com foco na experiência do usuário, trazendo um sistema de animação por texto baseado em tempo e múltiplos modos de jogo para desafiar tanto amigos quanto a inteligência do computador.
 
-### 🕹️ Funcionalidades Principais:
-- **Catálogo de 21 Elementos:** Uma lista massiva de opções interagindo em um ciclo de dominância.
-- **Inteligência de Combate:** Resolução automatizada do vencedor com base nas regras de negócio de cada objeto.
-- **Tratamento de Strings:** Sistema corrigido para garantir saídas limpas e ortografia impecável durante os anúncios de vitórias (como o elemento *veneno*).
-- **Interface via Terminal:** Fluxo dinâmico de entrada de dados, exibição de menus e feedbacks instantâneos para o jogador.
+### 🕹️ Modos de Jogo Inclusos:
+1. **Humano x Humano:** Permite que dois jogadores locais joguem juntos. Conta com uma mecânica inteligente de "limpeza automática de tela" multiplicando quebras de linha para evitar que o segundo jogador espie a jogada do primeiro.
+2. **Humano x Computador:** O jogador enfrenta a máquina, que realiza escolhas aleatórias e imprevisíveis através de algoritmos de randomização.
+3. **Computador x Computador:** Um modo de simulação onde duas inteligências artificiais se enfrentam. O usuário pode escolher entre usar nomes padrão ou batizar os computadores antes do início da partida.
 
 ---
 
-## 📐 Engenharia da Lógica: Como funciona?
+## ⚙️ Diferenciais do Código e Recursos Práticos
 
-Mapear 21 opções puramente no "braço" geraria um custo de desenvolvimento gigantesco e um código incompreensível. Para resolver isso de forma elegante, o algoritmo utiliza estruturas de dados indexadas:
+O desenvolvimento deste script aplicou conceitos fundamentais de lógica computacional e controle de fluxo:
 
-*   **Listas e Dicionários:** Mapeamento posicional onde cada elemento conhece exatamente o índice dos objetos que ele vence e dos objetos para os quais ele perde.
-*   **Operador Modular ou Varredura de Vetor:** A relação de ganha/perde é calculada baseada na distância circular dos índices dentro da lista, transformando um problema de dezenas de condições em uma verificação matemática simples.
+*   **Imersão com Timers (`time.sleep`):** Uso do módulo de tempo para cadenciar o jogo, gerando suspense ao ditar o ritmo do tradicional *"JO... KEN... PO!"* segundo a segundo.
+*   **Geração Aleatória (`random.randint`):** Aplicação de funções pseudoaleatórias para simular tomadas de decisão imprevisíveis por parte do computador.
+*   **Controle de Fluxo e Validação:** Laços de repetição contínuos (`while True`) garantem que o jogo só avance com entradas válidas e permitem que os usuários reiniciem partidas sem precisar fechar o programa.
+*   **Manipulação de Strings (`.split()`):** Captura e separação de múltiplos nomes informados em uma única linha de comando para otimizar a experiência do usuário.
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **Python 3.x** — Utilizado para estruturar a matriz de regras, lógica do jogo e loops de rodadas.
-- **Git & GitHub** — Para controle de versão e hospedagem do portfólio.
+- **Python 3.x** — Linguagem utilizada para toda a lógica de condições, loops e manipulação de tempo.
+- **Git & GitHub** — Para controle de versão e hospedagem do código.
 
 ---
 
 <p align="center">
-  Desenvolvido com muita lógica e estratégia por <a href="https://github.com/YOUTBMAT">Mateus Weiss</a> 🚀
+  Desenvolvido com foco e lógica por <a href="https://github.com/YOUTBMAT">Mateus Weiss</a> 🚀
 </p>
